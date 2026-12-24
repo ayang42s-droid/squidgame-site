@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Игра в кальмара: организаторам</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://api.squidgame.space:48126; base-uri 'none'; form-action 'none'">
+<meta name="api" content="https://api.squidgame.space:48126">
+<meta name="theme-color" content="#0d0b1a">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="monocraft.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="ui.css?v=4656cb96">
+<link rel="stylesheet" href="style.css?v=12cdc917">
+<link rel="stylesheet" href="account.css?v=d35a66dc">
+<script type="module" src="admin.js?v=6430ccb1"></script>
+</head>
+<body class="inner">
+<main>
+<div class="maze" aria-hidden="true"></div>
+<header class="bar wrap">
+  <a class="logo" href="./" aria-label="Squid Game, на главную"><img class="w" alt="" style="--w:49;--h:17" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAAARCAYAAAB0MEQqAAABCklEQVR42t1WwRGEIAwExrEAX5ZgDRZgERbjMBZjERZgDZTAywL8eI+7zIAGCQg33uWpMdnNxiSM/YFx14tNTvvxWSl7/hMkAPy6qJNz1TbBZDY57RR/rGg+g7jFMRCAr+fxlFizYQ8Fti6K7I8VzmVQUIuEjwA8191ABrYu6v3NhzzFXLmtYnZ2PBEahJIEa4+YdqGaMFWgAqznkYMaPhVM/6wkUpuLXC41RA4CmKoU9R5D4qotc7WVSK0CZTCkVkPA0qja5jS6rkZc1Tbo0vPFoOa4pUQsCOqEy/FvFOYKByC6G9C2AAKYCqXseUiVXYsyRqlkt1NMcrNQd26nJFfsndZ46mX8dXsBcrTZ5WI5a2IAAAAASUVORK5CYII="><span class="w word" style="--w:62;--h:24;--src:var(--w-squid)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span><span class="w word" style="--w:50;--h:24;--src:var(--w-game)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span></a>
+  <nav aria-label="Разделы"><a href="./">Главная</a><a href="account.html">Мой номер</a></nav>
+</header>
+<div class="wrap admin">
+  <h1 data-title="bids"><span class="sr">Панель модератора: заявки</span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-panel)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span><span class="row"><span class="w word" style="--w:122;--h:24;--src:var(--w-moderatora)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:12;--i:5"></i><i style="--x:73;--n:12;--i:6"></i><i style="--x:85;--n:12;--i:7"></i><i style="--x:97;--n:12;--i:8"></i><i style="--x:109;--n:13;--i:9"></i></span></span></h1>
+  <h1 data-title="list" hidden><span class="sr">Панель админа: игроки</span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-panel)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-admina)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span></h1>
+  <p class="wait-text" role="status">Загружаю…</p>
+  <div class="panel" hidden>
+    <div class="switch" role="tablist" aria-label="Что показать">
+      <button role="tab" id="t-bids" aria-controls="bids" aria-selected="true" type="button">Заявки</button>
+      <button role="tab" id="t-list" aria-controls="list" aria-selected="false" tabindex="-1" type="button">Игроки</button>
+    </div>
+    <p class="error" role="alert"></p>
+    <section id="bids" role="tabpanel" aria-labelledby="t-bids">
+      <div class="tools"><p class="total"></p></div>
+      <div class="finder">
+        <div class="pick" role="radiogroup" aria-label="Какие заявки показать">
+          <label><input type="radio" name="show" value="wait" checked><span>Ждут</span></label>
+          <label><input type="radio" name="show" value="in"><span>Приняты</span></label>
+          <label><input type="radio" name="show" value="no"><span>Отказы</span></label>
+          <label><input type="radio" name="show" value="all"><span>Все</span></label>
+        </div>
+        <div><label class="sr" for="find">Найти заявку</label><input id="find" type="search" placeholder="Ник" autocomplete="off" spellcheck="false"></div>
+      </div>
+      <div class="bids"></div>
+      <p class="empty" hidden></p>
+    </section>
+    <section id="list" role="tabpanel" aria-labelledby="t-list" hidden>
+    <div class="tools">
+      <p class="total"></p>
+      <button class="btn pink" type="button" id="event" hidden></button>
+      <button class="btn" type="button" id="toggle"></button>
+      <button class="btn" type="button" id="launcher" hidden></button>
+      <button class="btn" type="button" id="gate" hidden></button>
+      <button class="btn" type="button" id="when" hidden>Дата ивента</button>
+      <a class="btn" href="api/admin/players.csv" download="players.csv"><i class="ico download"></i>Таблица для Excel</a>
+    </div>
+    <label class="sr" for="search">Найти игрока</label>
+    <input id="search" type="search" placeholder="Ник или номер" autocomplete="off" spellcheck="false">
+    <div class="card list"><table><thead><tr><th>Номер</th><th>Ник</th><th>Статус</th><th>Записан</th><th><span class="sr">Действия</span></th></tr></thead><tbody></tbody></table><p class="empty" hidden></p></div>
+    </section>
+  </div>
+</div>
+<dialog class="card"><form method="dialog"><h2></h2><p class="text"></p><p class="secret" hidden></p><input id="number" inputmode="numeric" maxlength="3" autocomplete="off" aria-label="Новый номер" hidden><input id="date" maxlength="60" autocomplete="off" placeholder="15 января, 18:00 МСК" aria-label="Дата ивента" hidden><textarea id="reason" rows="3" maxlength="200" aria-label="Причина отказа" hidden></textarea><div class="buttons"><button class="btn pink" value="yes" id="yes"></button><button class="btn" value="no" id="no" formnovalidate>Отмена</button></div></form></dialog>
+</main>
+</body>
+</html>

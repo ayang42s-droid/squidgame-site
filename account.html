@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Запись на ивент: Игра в кальмара</title>
+<meta name="description" content="Подай заявку на ивент «Игра в кальмара» и получи номер игрока от 001 до 456.">
+<meta property="og:title" content="Игра в кальмара: запись на ивент">
+<meta property="og:description" content="Подай заявку и получи номер от 001 до 456.">
+<meta property="og:image" content="https://squidgame.space/social.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://api.squidgame.space:48126; base-uri 'none'; form-action 'none'">
+<meta name="api" content="https://api.squidgame.space:48126">
+<meta name="launcher" content="download/SquidLauncher.exe?v=d7f62576">
+<meta name="theme-color" content="#0d0b1a">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="monocraft.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="ui.css?v=4656cb96">
+<link rel="stylesheet" href="style.css?v=12cdc917">
+<link rel="stylesheet" href="account.css?v=d35a66dc">
+<script type="module" src="account.js?v=ab6ed195"></script>
+</head>
+<body class="inner">
+<main>
+<div class="maze" aria-hidden="true"></div>
+<header class="bar wrap">
+  <a class="logo" href="./" aria-label="Squid Game, на главную"><img class="w" alt="" style="--w:49;--h:17" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAAARCAYAAAB0MEQqAAABCklEQVR42t1WwRGEIAwExrEAX5ZgDRZgERbjMBZjERZgDZTAywL8eI+7zIAGCQg33uWpMdnNxiSM/YFx14tNTvvxWSl7/hMkAPy6qJNz1TbBZDY57RR/rGg+g7jFMRCAr+fxlFizYQ8Fti6K7I8VzmVQUIuEjwA8191ABrYu6v3NhzzFXLmtYnZ2PBEahJIEa4+YdqGaMFWgAqznkYMaPhVM/6wkUpuLXC41RA4CmKoU9R5D4qotc7WVSK0CZTCkVkPA0qja5jS6rkZc1Tbo0vPFoOa4pUQsCOqEy/FvFOYKByC6G9C2AAKYCqXseUiVXYsyRqlkt1NMcrNQd26nJFfsndZ46mX8dXsBcrTZ5WI5a2IAAAAASUVORK5CYII="><span class="w word" style="--w:62;--h:24;--src:var(--w-squid)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span><span class="w word" style="--w:50;--h:24;--src:var(--w-game)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span></a>
+  <nav aria-label="Разделы"><a href="./">Главная</a><a href="./#help">Помощь</a></nav>
+</header>
+<div class="wrap entry">
+  <div class="side">
+    <h1 class="guest-title"><span class="sr">Запись на ивент</span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-zapis)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span><span class="row"><span class="w word" style="--w:26;--h:24;--src:var(--w-na)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:13;--i:1"></i></span><span class="w word" style="--w:62;--h:24;--src:var(--w-ivent)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span></span></h1>
+    <h1 class="player-title" hidden><span class="sr">Ты игрок</span><span class="row"><span class="w word" style="--w:26;--h:24;--src:var(--w-ty)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:13;--i:1"></i></span><span class="w word" style="--w:62;--h:24;--src:var(--w-igrok)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span></span></h1>
+    <div class="stand">
+      <i class="lamp" aria-hidden="true"></i>
+      <p class="label" id="board-label">Свободных мест</p>
+      <div class="board" role="img" aria-labelledby="board-label"><i class="digit" style="--d:4"></i><i class="digit" style="--d:5"></i><i class="digit" style="--d:6"></i></div>
+      <i class="figure" aria-hidden="true"></i>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="wait-text" role="status">Загружаю…</p>
+
+    <section class="guest" hidden>
+      <div class="switch" role="tablist" aria-label="Заявка или вход">
+        <button role="tab" id="t-new" aria-controls="enter" aria-selected="true" type="button">Записаться</button>
+        <button role="tab" id="t-old" aria-controls="enter" aria-selected="false" tabindex="-1" type="button">Войти</button>
+      </div>
+    </section>
+
+    <section class="player" hidden>
+      <h2 class="nick-title"></h2>
+      <p class="mark"></p>
+      <p class="status" role="status"></p>
+      <p class="reason" hidden></p>
+      <p class="error" id="player-error" role="alert"></p>
+      <div class="buttons">
+        <a class="btn pink" data-when="in" role="link" aria-disabled="true" data-file><i class="ico download"></i>Скачать лаунчер</a>
+        <button class="btn pink" id="join" type="button" data-do="join" hidden>Занять место</button>
+        <a class="btn" href="admin.html" data-mod hidden>Панель модератора</a>
+        <a class="btn" href="admin.html#players" data-admin hidden>Панель админа</a>
+        <button class="btn" type="button" data-do="logout">Выйти</button>
+      </div>
+      <div data-when="in"><p class="help-text" data-closed>Скачивание лаунчера пока закрыто.</p><p class="help-text" data-need hidden>Скачать лаунчер можно будет, когда получишь номер.</p></div>
+    </section>
+
+    <form id="enter" method="post" novalidate hidden>
+      <div class="login">
+        <label for="nick">Ник в Minecraft</label>
+        <input id="nick" name="nick" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="16" required aria-describedby="nick-hint nick-error">
+        <p class="help-text" id="nick-hint">С этим ником и паролем ты потом войдёшь в лаунчер.</p>
+        <p class="error" id="nick-error" role="alert"></p>
+        <label for="pass">Пароль</label>
+        <div class="pass"><input id="pass" name="pass" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="pass-hint pass-error"><button type="button" class="eye-button" aria-pressed="false">Показать</button></div>
+        <p class="help-text" id="pass-hint">От 8 символов. Не ставь пароль от почты или Minecraft.</p>
+        <p class="error" id="pass-error" role="alert"></p>
+      </div>
+      <div class="ask" hidden>
+        <h2 id="ask-title">Заявка</h2>
+        <div class="rules">
+          <h3>Что нужно</h3>
+          <ul>
+            <li><b>Микрофон</b> <i class="must">обязательно</i></li>
+            <li><b>Свободный день ивента</b> <i class="must">обязательно</i><span data-date></span></li>
+            <li><b>Хороший ПК и стабильный интернет</b> <i>желательно</i></li>
+          </ul>
+          <h3>Как себя вести</h3>
+          <ul>
+            <li>Веди себя прилично и не оскорбляй других.</li>
+            <li>Никакого саундпада.</li>
+            <li>Никаких читов. Читеров на ивент не берём.</li>
+          </ul>
+        </div>
+        <label class="check"><input type="checkbox" id="mic" aria-describedby="mic-error"><i aria-hidden="true"></i><span>У меня есть рабочий микрофон</span></label>
+        <p class="error" id="mic-error" role="alert"></p>
+        <label class="check"><input type="checkbox" id="free" aria-describedby="free-error"><i aria-hidden="true"></i><span>День ивента у меня будет свободен</span></label>
+        <p class="error" id="free-error" role="alert"></p>
+        <label class="check"><input type="checkbox" id="rules" aria-describedby="rules-error"><i aria-hidden="true"></i><span>Правила понятны, буду их соблюдать</span></label>
+        <p class="error" id="rules-error" role="alert"></p>
+        <fieldset><legend>Какой у тебя ПК?</legend><div class="pick">
+          <label><input type="radio" name="pc" value="1" id="pc" aria-describedby="pc-error"><span>Хороший</span></label>
+          <label><input type="radio" name="pc" value="2" aria-describedby="pc-error"><span>Слабый</span></label>
+          <label><input type="radio" name="pc" value="3" aria-describedby="pc-error"><span>Не знаю</span></label>
+        </div><p class="error" id="pc-error" role="alert"></p></fieldset>
+        <fieldset><legend>Какой интернет?</legend><div class="pick">
+          <label><input type="radio" name="net" value="1" id="net" aria-describedby="net-error"><span>Стабильный</span></label>
+          <label><input type="radio" name="net" value="2" aria-describedby="net-error"><span>Обрывы</span></label>
+          <label><input type="radio" name="net" value="3" aria-describedby="net-error"><span>Не знаю</span></label>
+        </div><p class="error" id="net-error" role="alert"></p></fieldset>
+        <label for="note">Хочешь что-то добавить? <span class="soft">Можно пропустить</span></label>
+        <textarea id="note" rows="3" maxlength="200" aria-describedby="note-hint note-error"></textarea>
+        <p class="help-text" id="note-hint">До 200 символов. Телефон, адрес и пароли не пиши.</p>
+        <p class="error" id="note-error" role="alert"></p>
+      </div>
+      <p class="error" id="form-error" role="alert"></p>
+      <button class="btn pink wide" type="submit">Отправить заявку</button>
+      <p class="help-text only-new">Почта и телефон не нужны. Запиши пароль: вернуть его смогут только организаторы.</p>
+      <p class="help-text only-old">Не помнишь пароль? Напиши организаторам, они выдадут новый.</p>
+    </form>
+
+    <section class="player" hidden>
+      <div class="faq">
+        <details class="again-rules" data-when="wait in"><summary>Правила ивента</summary><div></div></details>
+        <details data-when="wait"><summary>Отозвать заявку</summary><div><p>Ответы сотрутся. Подать новую заявку можно, пока открыт приём.</p><button class="btn" type="button" data-do="quit">Отозвать</button></div></details>
+        <details data-when="in"><summary>Отказаться от места</summary><div><p>Номер сразу получит другой игрок. Чтобы вернуться, придётся записаться заново, и номер будет другой.</p><button class="btn" type="button" data-do="quit">Отказаться</button></div></details>
+        <details><summary>Сменить пароль</summary><div>
+          <form id="change" method="post" novalidate>
+            <input type="text" name="username" autocomplete="username" hidden>
+            <label for="old">Сейчас</label><input id="old" type="password" autocomplete="current-password" maxlength="128">
+            <label for="next">Новый</label><input id="next" type="password" autocomplete="new-password" maxlength="128">
+            <p class="error" role="alert"></p><button class="btn" type="submit">Сменить</button>
+          </form></div></details>
+        <details class="not-admin"><summary>Удалить запись</summary><div><p>Ник, пароль и номер сотрутся навсегда.</p>
+          <form id="erase" method="post" novalidate>
+            <label for="sure">Пароль</label><input id="sure" type="password" autocomplete="current-password" maxlength="128">
+            <p class="error" role="alert"></p><button class="btn" type="submit">Удалить навсегда</button>
+          </form></div></details>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+<footer class="wrap"><p>Фанатский ивент. Не связан с Netflix, Mojang и Microsoft.</p></footer>
+</body>
+</html>

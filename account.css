@@ -1,0 +1,117 @@
+/* Запись на ивент и список игроков */
+.inner main{min-height:calc(100vh - 80px);padding-bottom:72px}
+.inner .maze::before{background:linear-gradient(#131117,#13111700 180px,#13111700 calc(100% - 200px),var(--night)),#13111796}
+.inner footer{position:relative}
+.entry{display:grid;grid-template-columns:1fr 520px;gap:72px;padding-top:72px;align-items:start}
+.entry h1,.admin h1{--s:4px;margin-top:-20px}
+.stand{margin-top:124px}
+.card{border:12px solid;border-image:var(--p-panel) 6 fill/12px stretch;padding:22px 26px 26px;image-rendering:pixelated;min-width:0}
+.card h2{--s:2px;margin:0;font-size:27px;line-height:36px;font-weight:400;color:#fff;overflow-wrap:anywhere}
+.wait-text{color:var(--dim)}
+.switch{display:flex;gap:28px;margin-bottom:22px;border-bottom:4px solid #35303e}
+.switch button{font:inherit;color:var(--dim);background:none;border:0;padding:8px 0 12px;margin-bottom:-4px;border-bottom:4px solid transparent;cursor:pointer}
+.switch button:hover{color:#fff}
+.switch [aria-selected=true]{color:#fff;border-color:var(--pink)}
+label,legend{display:block;margin-top:18px;color:#fff}
+input,textarea{display:block;width:100%;height:54px;margin-top:8px;padding:0 12px;font:inherit;color:#fff;background:none;border:6px solid;border-image:var(--p-well) 3 fill/6px stretch;border-radius:0;outline-offset:0;image-rendering:pixelated;appearance:none}
+textarea{height:auto;min-height:108px;padding:6px 12px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#8f859b}
+input:-webkit-autofill{-webkit-text-fill-color:#fff;box-shadow:inset 0 0 0 60px #0c0a10}
+input[aria-invalid=true],textarea[aria-invalid=true]{outline:3px solid #ff8a7c}
+.pass{position:relative}
+.pass input{padding-right:124px}
+.eye-button{position:absolute;right:12px;top:8px;height:38px;font:inherit;color:var(--teal-l);background:none;border:0;cursor:pointer}
+.eye-button:hover{color:#fff}
+.help-text{margin-top:8px;color:var(--dim)}
+.error{margin-top:8px;color:#ff9c90}
+.error:empty{display:none}
+/* Заявка: правила, галочки и выбор из трёх */
+.login+.ask{margin-top:30px;padding-top:22px;border-top:4px solid #35303e}
+.login[hidden]+.ask{margin-top:26px}
+.rules h3{margin-top:14px;color:var(--teal-l)}
+.rules ul{list-style:none;padding:0;margin-top:6px;display:grid;gap:8px}
+.rules li{position:relative;padding-left:24px;color:var(--ink)}
+.rules li::before{content:"";position:absolute;left:2px;top:10px;width:8px;height:8px;background:var(--pink);box-shadow:2px 2px 0 var(--shadow)}
+.rules b{font-weight:400;color:#fff}
+.rules li i{font-style:normal;color:var(--dim);white-space:nowrap}
+.rules li .must{color:#fcdc84}
+.rules li span{display:block;color:var(--dim)}
+.soft{color:var(--dim)}
+.check{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:center;position:relative;min-height:36px;cursor:pointer}
+.check input,.pick input{position:absolute;opacity:0;width:36px;height:36px;margin:0;padding:0;border:0;cursor:pointer}
+.check i{width:36px;height:36px;border:6px solid;border-image:var(--p-well) 3 fill/6px stretch;image-rendering:pixelated;position:relative}
+.check input:checked~i{border:12px solid;border-image:var(--p-tile-teal) 6 fill/12px stretch}
+.check input:checked~i::after{content:"";position:absolute;inset:-3px;background:var(--i-check) 50%/18px no-repeat}
+.check:hover span,.pick label:hover{color:var(--pink-l)}
+.check input:focus-visible~i,.pick input:focus-visible+span{outline:3px solid var(--teal-l);outline-offset:2px}
+.check input[aria-invalid=true]~i{outline:3px solid #ff8a7c;outline-offset:2px}
+fieldset{border:0;padding:0;margin:22px 0 0;min-width:0}
+legend{margin:0;padding:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pick label{margin:0;position:relative;color:var(--dim)}
+.pick span{display:grid;place-content:center;height:48px;border:20px solid;border-width:14px 18px;border-image:var(--p-tile) 10 fill/20px stretch;line-height:20px;cursor:pointer;white-space:nowrap;image-rendering:pixelated}
+.pick input:checked+span{color:#fff;border-image-source:var(--p-tile-pink)}
+.mark{margin-top:8px}
+.mark:empty{display:none}
+.good{color:var(--teal-l)}
+.reason{margin:-8px 0 22px;padding:6px 10px;color:#fff;overflow-wrap:anywhere;border:6px solid;border-image:var(--p-well) 3 fill/6px stretch}
+.player+form .ask{margin-top:26px;padding-top:22px;border-top:4px solid #35303e}
+.wide{display:flex;width:100%;margin-top:22px}
+.wide+.help-text{margin-top:18px}
+.is-old .only-new,.is-new .only-old,.is-old #pass-hint,.is-old #nick-hint{display:none}
+.btn:disabled{filter:grayscale(.6) brightness(.75);cursor:default}
+.player .status{margin:8px 0 22px;color:var(--dim)}
+.buttons{display:flex;flex-wrap:wrap;gap:14px}
+.player .faq{margin-top:30px}
+.player details div{padding-right:0}
+.player details .btn{margin-top:16px}
+.shake{animation:shake .3s steps(6)}
+@keyframes shake{20%,60%{translate:-6px 0}40%,80%{translate:6px 0}}
+
+.admin{padding-top:72px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:24px 0 6px}
+.total{flex:1 1 100%}
+.list{margin-top:18px;padding:6px 14px;overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{font-weight:400;color:var(--dim);text-align:left}
+th,td{padding:9px 14px 9px 0;border-bottom:2px solid #35303e;white-space:nowrap}
+tbody tr:last-child td{border:0}
+td:first-child{color:var(--teal-l)}
+.bad{color:#ff9c90}.late{color:#fcdc84}
+.acts{display:flex;flex-wrap:wrap;gap:0 18px;min-width:330px}
+.acts button{font:inherit;color:var(--dim);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:underline 2px;text-underline-offset:5px}
+.acts button:hover{color:#fff}
+.empty{padding:18px 0;color:var(--dim)}
+dialog{margin:auto;width:min(560px,100vw - 36px);color:var(--ink);background:none}
+dialog::backdrop{background:#0c0a10cc}
+/* Заявки у организаторов */
+.admin .switch{margin:24px 0 0}
+.bids{display:grid;gap:14px;margin-top:18px}
+.bid{padding:12px 16px 14px;display:flex;justify-content:space-between;align-items:center;gap:14px 24px}
+.bid>div:first-child{display:grid;gap:8px;min-width:0}
+.bid h2{font-size:18px;line-height:27px}
+.bid h2 span{margin-left:14px}
+.bid dl{display:flex;flex-wrap:wrap;gap:0 24px;color:var(--dim)}
+.bid dl div{display:flex;gap:10px}
+.bid dd{margin:0;color:var(--ink)}
+.bid p{overflow-wrap:anywhere;color:var(--dim)}
+.bid .said{color:#fff}
+.bid .buttons{flex:none}
+.finder{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;align-items:end;margin-top:14px}
+dialog .text{margin:10px 0 20px}
+dialog input,dialog textarea{margin:0 0 20px}
+dialog #number{width:120px;text-align:center}
+.secret{margin:0 0 22px;padding:12px;font-size:27px;line-height:36px;color:var(--teal-l);user-select:all;border:6px solid;border-image:var(--p-well) 3 fill/6px stretch}
+@media(max-width:1180px){.entry{grid-template-columns:1fr 480px;gap:36px}}
+@media(max-width:900px){
+  .entry{grid-template-columns:1fr;gap:36px;padding-top:44px}
+  .stand{margin-top:70px}
+}
+@media(max-width:640px){
+  .entry h1,.admin h1{--s:3px;margin-top:-14px}
+  .admin h1{--s:2px;margin-top:-8px}
+  .card{padding:12px 14px 16px}
+  .bid{flex-direction:column;align-items:start}
+  .finder{grid-template-columns:1fr}
+  .list th:nth-child(4),.list td:nth-child(4){display:none}
+}

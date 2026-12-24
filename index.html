@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Игра в кальмара: скачать лаунчер</title>
+<meta name="description" content="Лаунчер ивента «Игра в кальмара» для Minecraft. Сам ставит Java, игру и моды. Windows 10 и 11.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://api.squidgame.space:48126; base-uri 'none'; form-action 'none'">
+<meta name="api" content="https://api.squidgame.space:48126">
+<meta name="launcher" content="download/SquidLauncher.exe?v=d7f62576">
+<meta name="theme-color" content="#0d0b1a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Игра в кальмара: лаунчер">
+<meta property="og:description" content="Подай заявку, скачай лаунчер и выходи на арену.">
+<meta property="og:image" content="https://squidgame.space/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="monocraft.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/arena.webp" as="image" type="image/webp" fetchpriority="high">
+<noscript><style>.hero{background-image:url(img/arena.webp)!important}</style></noscript>
+<link rel="stylesheet" href="ui.css?v=4656cb96">
+<link rel="stylesheet" href="style.css?v=12cdc917">
+<script type="module" src="app.js?v=4882409d"></script>
+</head>
+<body>
+<a class="skip" href="#download">Перейти к скачиванию</a>
+
+<section class="hero" id="top">
+  <canvas class="scene" aria-hidden="true"></canvas>
+  <header class="bar wrap">
+    <a class="logo" href="#top" aria-label="Squid Game, в начало"><img class="w" alt="" style="--w:49;--h:17" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADEAAAARCAYAAAB0MEQqAAABCklEQVR42t1WwRGEIAwExrEAX5ZgDRZgERbjMBZjERZgDZTAywL8eI+7zIAGCQg33uWpMdnNxiSM/YFx14tNTvvxWSl7/hMkAPy6qJNz1TbBZDY57RR/rGg+g7jFMRCAr+fxlFizYQ8Fti6K7I8VzmVQUIuEjwA8191ABrYu6v3NhzzFXLmtYnZ2PBEahJIEa4+YdqGaMFWgAqznkYMaPhVM/6wkUpuLXC41RA4CmKoU9R5D4qotc7WVSK0CZTCkVkPA0qja5jS6rkZc1Tbo0vPFoOa4pUQsCOqEy/FvFOYKByC6G9C2AAKYCqXseUiVXYsyRqlkt1NMcrNQd26nJFfsndZ46mX8dXsBcrTZ5WI5a2IAAAAASUVORK5CYII="><span class="w word" style="--w:62;--h:24;--src:var(--w-squid)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span><span class="w word" style="--w:50;--h:24;--src:var(--w-game)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span></a>
+    <nav aria-label="Разделы">
+      <a href="#launcher">Лаунчер</a>
+      <a href="#steps">Как попасть</a>
+      <a href="#help">Помощь</a>
+    </nav>
+    <div class="doors"><a class="btn staff" href="admin.html" hidden>Панель модератора</a><a class="btn enroll" href="account.html" data-join hidden>Записаться</a></div>
+  </header>
+
+  <div class="wrap pitch">
+    <h1><span class="sr">Игра в кальмара</span><span class="row"><span class="w word" style="--w:50;--h:24;--src:var(--w-igra)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span><span class="w word" style="--w:14;--h:24;--src:var(--w-v)"><i style="--x:0;--n:14;--i:0"></i></span></span><span class="row"><span class="w word" style="--w:98;--h:24;--src:var(--w-kalmara)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:12;--i:5"></i><i style="--x:73;--n:12;--i:6"></i><i style="--x:85;--n:13;--i:7"></i></span></span></h1>
+    <p>Лаунчер сам поставит Java, Minecraft и&nbsp;моды. Войди в&nbsp;свой аккаунт и&nbsp;играй.</p>
+    <a class="big" id="download" role="link" aria-disabled="true" data-file data-download><span class="sr">Скачать лаунчер</span><span class="w word" style="--w:86;--h:24;--src:var(--w-download)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:12;--i:5"></i><i style="--x:73;--n:13;--i:6"></i></span></a>
+    <p class="file" data-open hidden>345 КБ · Windows 10 и&nbsp;11</p>
+    <p class="file" data-closed role="status">Скачивание пока закрыто.</p>
+    <p class="file" data-need hidden><a href="account.html">Подай заявку</a>: скачать лаунчер можно, когда её примут.</p>
+    <div class="other">
+      <p>Нужен компьютер с&nbsp;Windows. Открой эту страницу на&nbsp;нём.</p>
+      <button class="btn" type="button" data-copy-link>Скопировать ссылку</button>
+      <p data-open hidden><a data-file>Всё равно скачать</a></p>
+    </div>
+  </div>
+
+  <div class="call" aria-hidden="true" hidden>
+    <span data-say="run"><span class="w word" style="--w:50;--h:24;--src:var(--w-s-run)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span></span><span data-say="stop"><span class="w word" style="--w:74;--h:24;--src:var(--w-s-stop)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span><span data-say="out"><span class="w word" style="--w:62;--h:24;--src:var(--w-s-out)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span></span><span data-say="won"><span class="w word" style="--w:74;--h:24;--src:var(--w-s-won)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span>
+  </div>
+  <div class="wrap game" hidden>
+    <button class="btn pink run" type="button"><i class="ico play"></i>Держи и беги</button>
+    <p class="hint">Ты игрок <b class="num">456</b>. Добеги до линии, а на красный замри.</p>
+    <p class="sr" role="status"></p>
+  </div>
+</section>
+
+<main>
+<div class="maze" aria-hidden="true"></div>
+<div class="truss" aria-hidden="true"></div>
+<section class="wrap look" id="launcher">
+  <div class="about">
+    <h2 data-show><span class="sr">Потыкай лаунчер</span><span class="row"><span class="w word" style="--w:86;--h:24;--src:var(--w-potykay)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:12;--i:5"></i><i style="--x:73;--n:13;--i:6"></i></span></span><span class="row"><span class="w word" style="--w:86;--h:24;--src:var(--w-launcher)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:12;--i:5"></i><i style="--x:73;--n:13;--i:6"></i></span></span></h2>
+    <div class="tabs" role="tablist" aria-label="Страницы лаунчера" aria-orientation="vertical" data-show="list">
+      <button role="tab" id="tab-0" aria-controls="screen" aria-selected="true" type="button"><i class="ico play"></i><span>Играть</span></button>
+      <button role="tab" id="tab-1" aria-controls="screen" aria-selected="false" tabindex="-1" type="button"><i class="ico skin"></i><span>Скин</span></button>
+      <button role="tab" id="tab-2" aria-controls="screen" aria-selected="false" tabindex="-1" type="button"><i class="ico settings"></i><span>Настройки</span></button>
+      <button role="tab" id="tab-3" aria-controls="screen" aria-selected="false" tabindex="-1" type="button"><i class="ico download"></i><span>Загрузки</span></button>
+    </div>
+  </div>
+  <div class="window" role="tabpanel" id="screen" aria-labelledby="tab-0" data-show="light">
+    <i class="lamp" aria-hidden="true"></i><i class="lamp two" aria-hidden="true"></i>
+    <div class="shot"><img src="img/1-start-filled.webp" width="360" height="240" alt="Главная страница лаунчера: аккаунт, память и кнопка «Играть»" loading="lazy" decoding="async"></div>
+    <p class="note">Аккаунт, память и одна большая кнопка. Пока ждёшь, кликни по кукле: в лаунчере с ней тоже можно сыграть.</p>
+  </div>
+</section>
+
+<section class="wrap seat" id="join" data-join hidden>
+  <div>
+    <h2 data-show><span class="sr">Запись на ивент</span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-zapis)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span><span class="row"><span class="w word" style="--w:26;--h:24;--src:var(--w-na)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:13;--i:1"></i></span><span class="w word" style="--w:62;--h:24;--src:var(--w-ivent)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span></span></h2>
+    <p class="seat-text">Запишись и&nbsp;получи свой номер от&nbsp;001 до&nbsp;456.</p>
+    <a class="btn pink" href="account.html">Записаться</a>
+  </div>
+  <div class="stand"><i class="lamp" aria-hidden="true"></i><p class="label" id="board-label">Свободных мест</p><div class="board" role="img" aria-labelledby="board-label"><i class="digit" style="--d:4"></i><i class="digit" style="--d:5"></i><i class="digit" style="--d:6"></i></div></div>
+</section>
+
+<section class="wrap" id="steps">
+  <h2 data-show><span class="sr">Четыре шага до арены</span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-chetyre)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span><span class="w word" style="--w:50;--h:24;--src:var(--w-shaga)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span></span><span class="row"><span class="w word" style="--w:26;--h:24;--src:var(--w-do)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:13;--i:1"></i></span><span class="w word" style="--w:62;--h:24;--src:var(--w-areny)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span></span></h2>
+  <ol class="steps" data-show="list">
+    <li class="now"><b class="chip">1</b><div class="film f3" aria-hidden="true"><i></i><span class="nick">Player_<span class="num">456</span></span></div><h3>Подай заявку</h3><p>Придумай пароль и&nbsp;ответь на&nbsp;пару вопросов. Организаторы проверят и&nbsp;дадут номер игрока.</p><p data-join hidden><a href="account.html">Открыть заявку</a></p></li>
+    <li><b class="chip">2</b><div class="film f1" aria-hidden="true"><i></i><span class="pips"></span></div><h3>Скачай лаунчер</h3><p>Один файл, 345 КБ. Устанавливать не&nbsp;нужно: открой его двойным кликом.</p><p data-open hidden><a data-file data-download>SquidLauncher.exe</a></p><p data-closed>Скачивание пока закрыто.</p><p data-need hidden>Можно, когда примут заявку.</p></li>
+    <li><b class="chip">3</b><div class="film f2" aria-hidden="true"><i></i></div><h3>Войди и&nbsp;жди</h3><p>Ник и&nbsp;пароль те же, что на&nbsp;сайте. Нажми «Скачать»: лаунчер заранее поставит Java, Minecraft и&nbsp;моды. Нужно несколько гигабайт на&nbsp;диске.</p></li>
+    <li><b class="chip">4</b><div class="film f4" aria-hidden="true"><i></i></div><h3>Играй</h3><p>Когда ивент начнётся, в&nbsp;лаунчере включится кнопка «Играть». Нажми её и&nbsp;заходи.</p></li>
+  </ol>
+</section>
+
+<section class="wrap help" id="help">
+  <h2 data-show><span class="sr">Нужна помощь</span><span class="row"><span class="w word" style="--w:62;--h:24;--src:var(--w-nuzhna)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:13;--i:4"></i></span></span><span class="row"><span class="w word" style="--w:74;--h:24;--src:var(--w-pomosch)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:13;--i:5"></i></span></span></h2>
+  <div class="faq" data-show="list">
+    <details open>
+      <summary>Загрузка не идёт или еле ползёт</summary>
+      <div><p>Моды и&nbsp;Java лаунчер качает с&nbsp;GitHub. Если GitHub у&nbsp;тебя не&nbsp;открывается, загрузка встанет. Попробуй по&nbsp;порядку:</p>
+      <ol class="tries">
+        <li>Выключи VPN. Без него тоже не&nbsp;качает? Включи и&nbsp;выбери другой регион.</li>
+        <li>Подключись к&nbsp;другой сети, например раздай интернет с&nbsp;телефона.</li>
+        <li>Нажми «Остановить», потом снова большую кнопку на&nbsp;главной. Готовые файлы заново качать не&nbsp;придётся.</li>
+        <li>Подожди полчаса и&nbsp;попробуй ещё раз.</li>
+      </ol></div>
+    </details>
+    <details><summary>Лаунчер пишет, что аккаунт не подтверждён</summary><div><p>Организаторы ещё не&nbsp;приняли твою заявку. Посмотри её на&nbsp;<a href="account.html">своей странице</a>. Чужой аккаунт не&nbsp;поможет: играть с&nbsp;ним сможет только кто-то один.</p></div></details>
+    <details><summary>В лаунчере нет кнопки «Играть»</summary><div><p>Ивент ещё не&nbsp;начался. До него можно только скачать файлы. Лаунчер сам включит «Играть», когда организаторы начнут.</p></div></details>
+    <details><summary>Загрузка оборвалась</summary><div><p>Открой лаунчер и снова нажми большую кнопку на&nbsp;главной. Он проверит готовые файлы и&nbsp;докачает остальное.</p></div></details>
+    <details><summary>Что будет с моим обычным Minecraft?</summary><div><p>Ничего. Ивент ставится в&nbsp;отдельную папку <code>%APPDATA%\.squidgame</code>. Другую можно выбрать в&nbsp;настройках лаунчера.</p></div></details>
+    <details><summary>Игра вылетает или тормозит</summary><div><p>На странице «Играть» есть шкала памяти. Сначала поставь 4&nbsp;ГБ, а&nbsp;если игра вылетает, добавь ещё пару делений.</p></div></details>
+    <details><summary>Есть версия для Mac, Linux или телефона?</summary><div><p>Нет, только для Windows 10 и&nbsp;11.</p></div></details>
+  </div>
+</section>
+</main>
+
+<section class="end">
+  <div class="wrap">
+    <div class="doll" aria-hidden="true"><i class="eye"></i><i class="eye"></i></div>
+    <div class="last">
+      <h2 data-show><span class="sr">Она уже ждёт</span><span class="row"><span class="w word" style="--w:38;--h:24;--src:var(--w-ona)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:13;--i:2"></i></span><span class="w word" style="--w:38;--h:24;--src:var(--w-uzhe)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:13;--i:2"></i></span></span><span class="row"><span class="w word" style="--w:50;--h:24;--src:var(--w-zhdet)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:13;--i:3"></i></span></span></h2>
+      <a class="big" role="link" aria-disabled="true" data-file data-download><span class="sr">Скачать лаунчер</span><span class="w word" style="--w:86;--h:24;--src:var(--w-download)"><i style="--x:0;--n:13;--i:0"></i><i style="--x:13;--n:12;--i:1"></i><i style="--x:25;--n:12;--i:2"></i><i style="--x:37;--n:12;--i:3"></i><i style="--x:49;--n:12;--i:4"></i><i style="--x:61;--n:12;--i:5"></i><i style="--x:73;--n:13;--i:6"></i></span></a>
+      <p class="file" data-open hidden>Версия 1.7.0 · 345 КБ · Windows 10 и&nbsp;11</p>
+      <p class="file" data-closed>Скачивание пока закрыто.</p>
+      <p class="file" data-need hidden><a href="account.html">Подай заявку</a>: скачать лаунчер можно, когда её примут.</p>
+    </div>
+  </div>
+</section>
+<footer class="wrap"><p>Фанатский ивент. Не связан с Netflix, Mojang и Microsoft.</p><p>Шрифт <a href="Monocraft-LICENSE.txt">Monocraft</a></p></footer>
+</body>
+</html>
